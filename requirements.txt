@@ -1,0 +1,10 @@
+customtkinter
+yt-dlp
+fastapi
+uvicorn[standard]
+requests
+passlib
+PyJWT
+pydantic
+colorist
+pynacl

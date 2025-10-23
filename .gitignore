@@ -1,0 +1,41 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Logs
+*.log
+downloader.log
+
+# Output / local data
+DESCARGADO/
+*.db
+server/data.db
+
+# Local config/tokens/licenses
+settings.json
+tokens.json
+license.json
+licencia_pubkey.txt
+
+# Environments
+.venv/
+venv/
+.env
+
+# IDE/editor
+.vscode/
+.idea/
+*.iml
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
+
